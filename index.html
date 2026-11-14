@@ -1,1 +1,257 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZIGO HUB | PLAY BEYOND LIMITS</title>
 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: white;
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #090909;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    color: #b45cff;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #b45cff;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background:
+    radial-gradient(ellipse at center, #241039 0%, #090909 55%, #050505 100%);
+}
+
+.hero h1 {
+    font-size: 65px;
+    color: white;
+    text-shadow: 0 0 25px #a64cff;
+}
+
+.hero h2 {
+    color: #bd70ff;
+    margin: 15px;
+    letter-spacing: 5px;
+}
+
+.hero p {
+    color: #aaa;
+    margin: 15px;
+    line-height: 2;
+}
+
+.button {
+    display: inline-block;
+    background: #a64cff;
+    color: black;
+    padding: 14px 30px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    box-shadow: 0 0 25px #a64cff;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #bd70ff;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111;
+    border: 1px solid #30213e;
+    padding: 28px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #b45cff;
+    box-shadow: 0 0 18px #65249b55;
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #c78aff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #aaa;
+    line-height: 2;
+}
+
+.about {
+    text-align: center;
+    background: #0b0b0b;
+}
+
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 30px;
+    color: #888;
+    border-top: 1px solid #252525;
+}
+
+footer strong {
+    color: #b45cff;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        font-size: 12px;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ZIGO</div>
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#videos">ویدیوها</a>
+        <a href="#bedwars">بدوارز</a>
+        <a href="#community">کامیونیتی</a>
+        <a href="#about">درباره ما</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>ZIGO</h1>
+    <h2>PLAY BEYOND LIMITS</h2>
+    <p>به دنیای اختصاصی ZIGO خوش آمدید!</p>
+    <p>اینجا دنیای Minecraft و BedWars است.</p>
+    <a href="#bedwars" class="button">ورود به دنیای بدوارز</a>
+</div>
+
+<section id="videos">
+    <h2 class="section-title">🎬 ویدیوهای ZIGO</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>آخرین ویدیوها</h3>
+            <p>به‌زودی جدیدترین ویدیوهای ماینکرفت ZIGO اینجا قرار می‌گیرند.</p>
+        </div>
+        <div class="card">
+            <h3>بهترین لحظات</h3>
+            <p>لحظات هیجان‌انگیز و مبارزات BedWars.</p>
+        </div>
+    </div>
+</section>
+
+<section id="bedwars">
+    <h2 class="section-title">⚔️ دنیای BEDWARS</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>چالش‌های بدوارز</h3>
+            <p>چالش‌های جذاب و سرگرم‌کننده برای بازیکنان.</p>
+        </div>
+        <div class="card">
+            <h3>مسابقات</h3>
+            <p>اطلاعات مسابقات و رویدادهای کامیونیتی ZIGO.</p>
+        </div>
+        <div class="card">
+            <h3>آموزش‌ها</h3>
+            <p>ترفندها و نکات کاربردی Minecraft BedWars.</p>
+        </div>
+    </div>
+</section>
+
+<section id="community">
+    <h2 class="section-title">🏆 کامیونیتی ZIGO</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>پلیرهای برتر</h3>
+            <p>جدول رتبه‌بندی اعضای کامیونیتی در آینده اضافه می‌شود.</p>
+        </div>
+        <div class="card">
+            <h3>ایونت‌های ویژه</h3>
+            <p>منتظر رویدادهای اختصاصی ZIGO باشید!</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">درباره ZIGO</h2>
+    <p style="color:#aaa;line-height:2">
+        ZIGO یک برند گیمینگ با تمرکز بر Minecraft و BedWars است.
+        <br>
+        هدف ما ساخت یک کامیونیتی جذاب برای گیمرهاست.
+    </p>
+</section>
+
+<footer>
+    <strong>ZIGO HUB</strong>
+    <p>PLAY BEYOND LIMITS</p>
+    <p>© 2026 ZIGO UNIVERSE</p>
+</footer>
+
+</body>
+  </html>
